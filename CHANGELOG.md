@@ -1,4 +1,15 @@
 
+## 0.35.1 - 2026-12-11
+
+### Documentation
+- Add the feature work checkpoint pointer
+
+
+### Fixed
+- Treat a mode as active only inside its time window
+
+
+
 ## 0.35.0 - 2026-11-10
 
 ### Added
