@@ -488,6 +488,11 @@ struct AppTests {
         #expect(body.contains(#"<canvas id="new-user-history-chart""#))
         #expect(body.contains(#"id="total-user-history-data">[{"date":"2026-09-08""#))
         #expect(body.contains(#"id="new-user-history-data">[{"date":"2026-09-08""#))
+        // Each chart names the series it plots and its label, so no legend entry is unnamed.
+        #expect(body.contains(#"data-series="total_users""#))
+        #expect(body.contains(#"data-series="new_users""#))
+        #expect(body.contains(#"data-label="Total users""#))
+        #expect(body.contains(#"data-label="New users""#))
         #expect(body.contains("/static/js/vendor/chart.umd.min.js"))
         #expect(body.contains("/static/js/admin/metrics-chart.js"))
         // Thousands grouping.
