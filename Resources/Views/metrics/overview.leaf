@@ -57,12 +57,14 @@
 			</div>
 
 			<div class="metric-grid metric-grid-2">
-				<div class="metrics-chart" data-user-history="total-user-history-data"
+				<div class="metrics-chart" data-user-history="total-user-history-data" data-series="total_users"
+					data-label="#(meta.l10n.metrics_chart_total_series)"
 					data-label-total="#(meta.l10n.metrics_chart_total_series)">
 					<canvas id="total-user-history-chart" role="img" aria-label="#(meta.l10n.metrics_chart_users_label)"></canvas>
 					<p class="metrics-chart-empty" hidden>#(meta.l10n.metrics_chart_empty)</p>
 				</div>
-				<div class="metrics-chart" data-user-history="new-user-history-data"
+				<div class="metrics-chart" data-user-history="new-user-history-data" data-series="new_users"
+					data-label="#(meta.l10n.metrics_chart_new_series)"
 					data-label-total="#(meta.l10n.metrics_chart_new_series)">
 					<canvas id="new-user-history-chart" role="img" aria-label="#(meta.l10n.metrics_chart_users_label)"></canvas>
 					<p class="metrics-chart-empty" hidden>#(meta.l10n.metrics_chart_empty)</p>
