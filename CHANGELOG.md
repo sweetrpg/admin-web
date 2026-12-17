@@ -1,4 +1,11 @@
 
+## 0.35.2 - 2026-12-17
+
+### Fixed
+- Name the series each user-history chart plots
+
+
+
 ## 0.35.1 - 2026-12-11
 
 ### Documentation
