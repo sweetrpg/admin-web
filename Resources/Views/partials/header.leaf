@@ -29,7 +29,7 @@
 		</div>
 	</div>
 	<div class="avatar-menu">
-		<button type="button" class="avatar-menu-trigger">
+		<button type="button" class="avatar-menu-trigger" aria-label="#(meta.l10n.menu_account)">
 			#if(user):
 				#if(user.avatarGravatarURL):
 				<img class="avatar-menu-avatar" src="#(user.avatarGravatarURL)" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
