@@ -1,4 +1,11 @@
 
+## 0.35.3 - 2026-12-27
+
+### Fixed
+- Name the avatar menu trigger
+
+
+
 ## 0.35.2 - 2026-12-17
 
 ### Fixed
