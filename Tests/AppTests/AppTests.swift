@@ -272,7 +272,7 @@ struct AppTests {
       try await app.testing().test(.GET, "test-header") { res in
         #expect(res.status == .ok)
         let body = res.body.string
-        #expect(body.contains(#"class="avatar-menu-trigger""#))
+        #expect(body.contains(#"class="avatar-menu-trigger" aria-label="Account menu""#))
         #expect(body.contains(#"class="avatar-menu-name">Alice Example"#))
         #expect(body.contains(#"class="avatar-menu-email">alice@example.com"#))
         #expect(body.contains(#"href="/users/profile">Profile"#))
