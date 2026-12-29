@@ -1,4 +1,5 @@
 import Foundation
+import NIOConcurrencyHelpers
 import Vapor
 
 /// Loads the flat dotted-key locale tables from `Resources/Localizations/<code>.json` at
@@ -7,7 +8,13 @@ import Vapor
 /// `#(meta.l10n.<key>)` (see `PageMeta.l10n`). Part of the platform-wide localization contract -
 /// see sweetrpg/platform OpenSpec change `full-localization-web-apps`.
 enum I18n {
-  nonisolated(unsafe) static var tables: [String: [String: String]] = [:]
+  private static let storage = NIOLockedValueBox<[String: [String: String]]>([:])
+
+  /// Locked because tests run `configure` in parallel, and each run replaces the tables.
+  static var tables: [String: [String: String]] {
+    get { storage.withLockedValue { $0 } }
+    set { storage.withLockedValue { $0 = newValue } }
+  }
   static let defaultLocale = "en"
 
   static func loadTables() throws {
