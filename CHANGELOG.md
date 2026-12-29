@@ -1,4 +1,16 @@
 
+## 0.35.4 - 2026-12-29
+
+### Documentation
+- Drop the private link from the PR template
+- Link the org contribution policy
+
+
+### Fixed
+- Lock the translation tables
+
+
+
 ## 0.35.3 - 2026-12-27
 
 ### Fixed
